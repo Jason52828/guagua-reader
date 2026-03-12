@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">呱呱</string>
+    <string name="wake_word">呱呱</string>
+    <string name="notification_channel_name">朗读控制</string>
+    <string name="notification_channel_description">控制文章朗读</string>
+    <string name="reader_notification_title">正在朗读</string>
+    <string name="reader_notification_content">下拉控制播放</string>
+    <string name="accessibility_service_description">呱呱需要无障碍权限来读取屏幕上的文章内容，以便为你朗读。</string>
+</resources>
