@@ -18,8 +18,14 @@
     <!-- 语音交互服务权限 -->
     <uses-permission android:name="android.permission.BIND_VOICE_INTERACTION_SERVICE" />
 
-    <!-- 通知权限 -->
+    <!-- 通知权限 (Android 13+) -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- 后台服务 (Android 14+) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+
+    <!-- 读取剪贴板 (用于获取分享的文本) -->
+    <uses-permission android:name="android.permission.READ_CLIPBOARD" />
 
     <!-- Wake Lock 用于保持服务运行 -->
     <uses-permission android:name="android.permission.WAKE_LOCK" />

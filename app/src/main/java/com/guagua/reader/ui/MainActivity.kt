@@ -63,6 +63,9 @@ class MainActivity : AppCompatActivity() {
         setupUI()
         updatePermissionsUI()
         observeViewModel()
+
+        // 启动时自动请求权限
+        requestPermissionsIfNeeded()
     }
 
     private fun setupUI() {
@@ -175,5 +178,35 @@ class MainActivity : AppCompatActivity() {
     override fun onDestroy() {
         super.onDestroy()
         ttsEngine.shutdown()
+    }
+
+    private fun requestPermissionsIfNeeded() {
+        // 自动请求运行时权限
+        val missing = permissionsManager.getMissingPermissions()
+        if (missing.isNotEmpty()) {
+            // 延迟一点请求，让用户先看到界面
+            binding.root.postDelayed({
+                permissionLauncher.launch(missing.toTypedArray())
+            }, 500)
+        }
+
+        // 提醒用户开启无障碍服务
+        if (!permissionsManager.isAccessibilityServiceEnabled()) {
+            binding.root.postDelayed({
+                showAccessibilityGuideDialog()
+            }, 1000)
+        }
+    }
+
+    private fun showAccessibilityGuideDialog() {
+        androidx.appcompat.app.AlertDialog.Builder(this)
+            .setTitle("开启无障碍服务")
+            .setMessage("呱呱需要无障碍服务权限来读取屏幕上的文章内容。\n\n开启步骤：\n1. 点击下方按钮\n2. 找到「呱呱」\n3. 开启开关")
+            .setPositiveButton("去设置") { _, _ ->
+                openAccessibilitySettings()
+            }
+            .setNegativeButton("稍后", null)
+            .setCancelable(false)
+            .show()
     }
 }
