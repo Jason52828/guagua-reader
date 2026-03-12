@@ -1,0 +1,15 @@
+{
+  "allowedTools": [
+    "Bash",
+    "Read",
+    "Write",
+    "Edit",
+    "Glob",
+    "Grep",
+    "TaskCreate",
+    "TaskUpdate",
+    "TaskList",
+    "TaskGet"
+  ],
+  "hasTrustDialogAccepted": true
+}

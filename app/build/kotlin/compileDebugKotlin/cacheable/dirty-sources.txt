@@ -1,0 +1,13 @@
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\extractor\TextExtractor.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\ui\MainActivity.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\service\ReaderNotificationManager.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\tts\TTSConfig.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\tts\TTSEngine.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\data\model\PlaybackState.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\ui\PermissionsManager.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\data\repository\ContentRepository.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\player\PlaybackController.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\ui\viewmodel\MainViewModel.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\service\ReaderService.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\data\model\ReadingContent.kt
+C:\Users\jason\projects\guagua-reader\app\src\main\java\com\guagua\reader\service\ContentAccessibilityService.kt

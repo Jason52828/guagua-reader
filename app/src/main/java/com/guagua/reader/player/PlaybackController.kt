@@ -7,8 +7,14 @@ import com.guagua.reader.tts.TTSConfig
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
 
 class PlaybackController(private val ttsEngine: TTSEngine) {
+
+    private val controllerScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
 
     private val _playbackState = MutableStateFlow<PlaybackState>(PlaybackState.Idle)
     val playbackState: StateFlow<PlaybackState> = _playbackState.asStateFlow()
@@ -83,12 +89,14 @@ class PlaybackController(private val ttsEngine: TTSEngine) {
         playCurrentParagraph()
 
         // Auto-advance to next paragraph
-        ttsEngine.isSpeaking.collect { isSpeaking ->
-            if (!isSpeaking && _playbackState.value.isPlaying && !isPaused) {
-                if (_currentParagraphIndex.value < paragraphs.size - 1) {
-                    next()
-                } else {
-                    _playbackState.value = PlaybackState.Idle
+        controllerScope.launch {
+            ttsEngine.isSpeaking.collect { isSpeaking ->
+                if (!isSpeaking && _playbackState.value.isPlaying && !isPaused) {
+                    if (_currentParagraphIndex.value < paragraphs.size - 1) {
+                        next()
+                    } else {
+                        _playbackState.value = PlaybackState.Idle
+                    }
                 }
             }
         }

@@ -43,7 +43,7 @@ class TTSEngine(context: Context) : TextToSpeech.OnInitListener {
 
     fun speak(text: String, utteranceId: String = "utterance_$text") {
         if (_isReady.value) {
-            tts.speechRate = config.speechRate
+            tts.setSpeechRate(config.speechRate)
             tts.setPitch(config.pitch)
 
             tts.speak(
@@ -86,7 +86,7 @@ class TTSEngine(context: Context) : TextToSpeech.OnInitListener {
     fun setConfig(newConfig: TTSConfig) {
         this.config = newConfig
         if (_isReady.value) {
-            tts.speechRate = newConfig.speechRate
+            tts.setSpeechRate(newConfig.speechRate)
             tts.setPitch(newConfig.pitch)
             newConfig.voiceName?.let { voiceName ->
                 tts.voices.find { it.name == voiceName }?.let { voice ->
@@ -99,7 +99,7 @@ class TTSEngine(context: Context) : TextToSpeech.OnInitListener {
     fun setSpeechRate(rate: Float) {
         config = config.copy(speechRate = rate)
         if (_isReady.value) {
-            tts.speechRate = rate
+            tts.setSpeechRate(rate)
         }
     }
 
@@ -119,7 +119,7 @@ class TTSEngine(context: Context) : TextToSpeech.OnInitListener {
             VoiceInfo(
                 name = voice.name,
                 locale = voice.locale.toString(),
-                quality = if (voice.isQualityHigh) "high" else "normal",
+                quality = "normal",  // Android Voice API doesn't expose quality info
                 isNetworkConnectionRequired = voice.isNetworkConnectionRequired
             )
         }
