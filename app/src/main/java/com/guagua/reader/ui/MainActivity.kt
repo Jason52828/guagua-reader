@@ -9,7 +9,6 @@ import android.provider.Settings
 import android.view.View
 import android.widget.SeekBar
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.lifecycleScope
@@ -26,21 +25,10 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
     private lateinit var permissionsManager: PermissionsManager
+    private lateinit var viewModel: MainViewModel
     private lateinit var ttsEngine: TTSEngine
     private lateinit var playbackController: PlaybackController
     private lateinit var contentRepository: ContentRepository
-
-    private val viewModel: MainViewModel by viewModels {
-        val tts = TTSEngine(this)
-        val controller = PlaybackController(tts)
-        val repo = ContentRepository.getInstance()
-
-        this.ttsEngine = tts
-        this.playbackController = controller
-        this.contentRepository = repo
-
-        MainViewModel(repo, controller, tts)
-    }
 
     private val permissionLauncher = registerForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
@@ -56,6 +44,12 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
+        // Initialize components first
+        contentRepository = ContentRepository.getInstance()
+        ttsEngine = TTSEngine(this)
+        playbackController = PlaybackController(ttsEngine)
+        viewModel = MainViewModel(contentRepository, playbackController, ttsEngine)
 
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)

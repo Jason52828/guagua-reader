@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.guagua.reader.app-mergeDebugResources-33:/values-my/values-my.xml",
+            "outputFile": "com.guagua.reader.app-mergeDebugResources-35:/values-my/values-my.xml",
             "map": [
                 {
                     "source": "C:\\Users\\jason\\.gradle\\caches\\transforms-3\\af226701e07b6e5753175ffad1df9a85\\transformed\\appcompat-1.6.1\\res\\values-my\\values-my.xml",

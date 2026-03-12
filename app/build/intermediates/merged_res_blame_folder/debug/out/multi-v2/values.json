@@ -1,25 +1,8 @@
 {
     "logs": [
         {
-            "outputFile": "com.guagua.reader.app-mergeDebugResources-33:/values/values.xml",
+            "outputFile": "com.guagua.reader.app-mergeDebugResources-35:/values/values.xml",
             "map": [
-                {
-                    "source": "C:\\Users\\jason\\.gradle\\caches\\transforms-3\\ab5ba00a2a3ed5fa47d05b341e5c67a9\\transformed\\jetified-activity-1.8.0\\res\\values\\values.xml",
-                    "from": {
-                        "startLines": "2,3",
-                        "startColumns": "4,4",
-                        "startOffsets": "55,97",
-                        "endColumns": "41,59",
-                        "endOffsets": "92,152"
-                    },
-                    "to": {
-                        "startLines": "1821,1862",
-                        "startColumns": "4,4",
-                        "startOffsets": "121213,123283",
-                        "endColumns": "41,59",
-                        "endOffsets": "121250,123338"
-                    }
-                },
                 {
                     "source": "C:\\Users\\jason\\.gradle\\caches\\transforms-3\\f47d16a6556e4855c9392813a19b75da\\transformed\\cardview-1.0.0\\res\\values\\values.xml",
                     "from": {
@@ -348,6 +331,23 @@
                         "endLines": "138,141,1051,11233",
                         "endColumns": "55,47,51,24",
                         "endOffsets": "7047,7203,62706,713452"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\jason\\.gradle\\caches\\transforms-3\\9c1fc1562dc02c13cd2175e1d12d6cf1\\transformed\\jetified-activity-1.8.2\\res\\values\\values.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,97",
+                        "endColumns": "41,59",
+                        "endOffsets": "92,152"
+                    },
+                    "to": {
+                        "startLines": "1821,1862",
+                        "startColumns": "4,4",
+                        "startOffsets": "121213,123283",
+                        "endColumns": "41,59",
+                        "endOffsets": "121250,123338"
                     }
                 }
             ]

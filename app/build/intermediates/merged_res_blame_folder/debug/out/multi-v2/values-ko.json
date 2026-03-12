@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.guagua.reader.app-mergeDebugResources-33:/values-ko/values-ko.xml",
+            "outputFile": "com.guagua.reader.app-mergeDebugResources-35:/values-ko/values-ko.xml",
             "map": [
                 {
                     "source": "C:\\Users\\jason\\.gradle\\caches\\transforms-3\\184958b59b0b0fbc0694ac3308e227ed\\transformed\\material-1.11.0\\res\\values-ko\\values-ko.xml",
