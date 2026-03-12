@@ -12,8 +12,10 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
-import androidx.lifecycle.lifecycle.collectWithLifecycle
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
 import com.guagua.reader.R
+import kotlinx.coroutines.launch
 import com.guagua.reader.data.repository.ContentRepository
 import com.guagua.reader.databinding.ActivityMainBinding
 import com.guagua.reader.player.PlaybackController
@@ -157,19 +159,23 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun observeViewModel() {
-        viewModel.uiState.collectWithLifecycle { state ->
-            // Update TTS status
-            binding.ttsStatusText.text =
-                if (state.isTTSReady) "✓ 语音引擎已就绪" else "初始化中..."
+        lifecycleScope.launch {
+            repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.STARTED) {
+                viewModel.uiState.collect { state ->
+                    // Update TTS status
+                    binding.ttsStatusText.text =
+                        if (state.isTTSReady) "✓ 语音引擎已就绪" else "初始化中..."
 
-            // Update play/pause button
-            binding.pauseButton.apply {
-                if (state.isPlaying) {
-                    text = "暂停"
-                    icon = ContextCompat.getDrawable(this@MainActivity, R.drawable.ic_pause)
-                } else {
-                    text = "继续"
-                    icon = ContextCompat.getDrawable(this@MainActivity, R.drawable.ic_play)
+                    // Update play/pause button
+                    binding.pauseButton.apply {
+                        if (state.isPlaying) {
+                            text = "暂停"
+                            icon = ContextCompat.getDrawable(this@MainActivity, R.drawable.ic_pause)
+                        } else {
+                            text = "继续"
+                            icon = ContextCompat.getDrawable(this@MainActivity, R.drawable.ic_play)
+                        }
+                    }
                 }
             }
         }
