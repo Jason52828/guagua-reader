@@ -25,16 +25,7 @@ public final class ActivityMainBinding implements ViewBinding {
   private final CoordinatorLayout rootView;
 
   @NonNull
-  public final MaterialButton grantPermissionsButton;
-
-  @NonNull
   public final MaterialButton pauseButton;
-
-  @NonNull
-  public final MaterialCardView permissionsCard;
-
-  @NonNull
-  public final TextView permissionsStatusText;
 
   @NonNull
   public final MaterialButton playButton;
@@ -61,17 +52,13 @@ public final class ActivityMainBinding implements ViewBinding {
   public final TextView ttsStatusText;
 
   private ActivityMainBinding(@NonNull CoordinatorLayout rootView,
-      @NonNull MaterialButton grantPermissionsButton, @NonNull MaterialButton pauseButton,
-      @NonNull MaterialCardView permissionsCard, @NonNull TextView permissionsStatusText,
-      @NonNull MaterialButton playButton, @NonNull SeekBar speedSeekBar,
-      @NonNull TextView speedText, @NonNull MaterialButton stopButton,
-      @NonNull TextInputEditText testTextInput, @NonNull MaterialToolbar toolbar,
-      @NonNull MaterialCardView ttsStatusCard, @NonNull TextView ttsStatusText) {
+      @NonNull MaterialButton pauseButton, @NonNull MaterialButton playButton,
+      @NonNull SeekBar speedSeekBar, @NonNull TextView speedText,
+      @NonNull MaterialButton stopButton, @NonNull TextInputEditText testTextInput,
+      @NonNull MaterialToolbar toolbar, @NonNull MaterialCardView ttsStatusCard,
+      @NonNull TextView ttsStatusText) {
     this.rootView = rootView;
-    this.grantPermissionsButton = grantPermissionsButton;
     this.pauseButton = pauseButton;
-    this.permissionsCard = permissionsCard;
-    this.permissionsStatusText = permissionsStatusText;
     this.playButton = playButton;
     this.speedSeekBar = speedSeekBar;
     this.speedText = speedText;
@@ -109,27 +96,9 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.grantPermissionsButton;
-      MaterialButton grantPermissionsButton = ViewBindings.findChildViewById(rootView, id);
-      if (grantPermissionsButton == null) {
-        break missingId;
-      }
-
       id = R.id.pauseButton;
       MaterialButton pauseButton = ViewBindings.findChildViewById(rootView, id);
       if (pauseButton == null) {
-        break missingId;
-      }
-
-      id = R.id.permissionsCard;
-      MaterialCardView permissionsCard = ViewBindings.findChildViewById(rootView, id);
-      if (permissionsCard == null) {
-        break missingId;
-      }
-
-      id = R.id.permissionsStatusText;
-      TextView permissionsStatusText = ViewBindings.findChildViewById(rootView, id);
-      if (permissionsStatusText == null) {
         break missingId;
       }
 
@@ -181,9 +150,9 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityMainBinding((CoordinatorLayout) rootView, grantPermissionsButton,
-          pauseButton, permissionsCard, permissionsStatusText, playButton, speedSeekBar, speedText,
-          stopButton, testTextInput, toolbar, ttsStatusCard, ttsStatusText);
+      return new ActivityMainBinding((CoordinatorLayout) rootView, pauseButton, playButton,
+          speedSeekBar, speedText, stopButton, testTextInput, toolbar, ttsStatusCard,
+          ttsStatusText);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

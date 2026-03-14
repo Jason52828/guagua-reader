@@ -1,5 +1,9 @@
 [
     {
+        "merged": "C:\\Users\\jason\\.gradle\\daemon\\8.2\\com.guagua.reader.app-mergeDebugResources-36:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\jason\\.gradle\\daemon\\8.2\\com.guagua.reader.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
         "merged": "com.guagua.reader.app-mergeDebugResources-36:/layout/activity_main.xml",
         "source": "com.guagua.reader.app-main-39:/layout/activity_main.xml"
     }

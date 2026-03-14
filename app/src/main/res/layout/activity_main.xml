@@ -29,9 +29,8 @@
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- 权限状态卡片 -->
+            <!-- 引导提示 -->
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/permissionsCard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
@@ -46,25 +45,16 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="权限状态"
+                        android:text="使用方法"
                         android:textSize="14sp"
                         android:textStyle="bold" />
 
                     <TextView
-                        android:id="@+id/permissionsStatusText"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
-                        android:text="正在检查..."
+                        android:text="1. 在任何App中点击「分享」按钮\n2. 选择「呱呱」\n3. 文章自动填充，点击播放即可朗读"
                         android:textSize="12sp" />
-
-                    <com.google.android.material.button.MaterialButton
-                        android:id="@+id/grantPermissionsButton"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="8dp"
-                        android:text="授予权限"
-                        style="@style/Widget.Material3.Button.OutlinedButton" />
 
                 </LinearLayout>
 
@@ -119,7 +109,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="测试朗读"
+                        android:text="文章内容"
                         android:textSize="14sp"
                         android:textStyle="bold" />
 
@@ -133,8 +123,8 @@
                             android:id="@+id/testTextInput"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:hint="输入要朗读的文本"
-                            android:minHeight="100dp"
+                            android:hint="粘贴或分享文章到这里"
+                            android:minHeight="150dp"
                             android:gravity="top"
                             android:text="你好，我是呱呱。很高兴认识你！" />
 

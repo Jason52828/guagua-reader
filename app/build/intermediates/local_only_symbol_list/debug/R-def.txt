@@ -6,10 +6,7 @@ drawable ic_notification
 drawable ic_pause
 drawable ic_play
 drawable ic_stop
-id grantPermissionsButton
 id pauseButton
-id permissionsCard
-id permissionsStatusText
 id playButton
 id speedSeekBar
 id speedText
@@ -21,12 +18,9 @@ id ttsStatusText
 layout activity_main
 mipmap ic_launcher
 mipmap ic_launcher_round
-string accessibility_service_description
 string app_name
 string notification_channel_description
 string notification_channel_name
 string reader_notification_content
 string reader_notification_title
-string wake_word
 style Theme.GuaguaReader
-xml accessibility_service_config

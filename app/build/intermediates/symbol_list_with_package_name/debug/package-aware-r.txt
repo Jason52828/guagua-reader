@@ -3282,7 +3282,6 @@ id fullscreen_header
 id ghost_view
 id ghost_view_holder
 id gone
-id grantPermissionsButton
 id graph
 id graph_wrap
 id group_divider
@@ -3431,8 +3430,6 @@ id pathRelative
 id pauseButton
 id peekHeight
 id percent
-id permissionsCard
-id permissionsStatusText
 id pin
 id playButton
 id position
@@ -3812,7 +3809,6 @@ string abc_searchview_description_voice
 string abc_shareactionprovider_share_with
 string abc_shareactionprovider_share_with_application
 string abc_toolbar_collapse_description
-string accessibility_service_description
 string androidx_startup
 string app_name
 string appbar_scrolling_view_behavior
@@ -3957,7 +3953,6 @@ string searchview_navigation_content_description
 string side_sheet_accessibility_pane_title
 string side_sheet_behavior
 string status_bar_notification_info_overflow
-string wake_word
 style AlertDialog_AppCompat
 style AlertDialog_AppCompat_Light
 style Animation_AppCompat_Dialog
@@ -5228,4 +5223,3 @@ styleable ViewPager2 android_orientation
 styleable ViewStubCompat android_id android_layout android_inflatedId
 styleable ViewTransition android_id SharedValue SharedValueId clearsTag duration ifTagNotSet ifTagSet motionInterpolator motionTarget onStateTransition pathMotionArc setsTag transitionDisable upDuration viewTransitionMode
 styleable include constraintSet
-xml accessibility_service_config
