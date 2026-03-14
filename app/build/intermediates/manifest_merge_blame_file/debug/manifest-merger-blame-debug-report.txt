@@ -86,153 +86,154 @@
 53-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:37:9-54
 54        android:supportsRtl="true"
 54-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:38:9-35
-55        android:theme="@style/Theme.GuaguaReader" >
-55-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:39:9-50
-56
-57        <!-- 主 Activity -->
-58        <activity
-58-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:42:9-50:20
-59            android:name="com.guagua.reader.ui.MainActivity"
-59-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:43:13-44
-60            android:exported="true"
-60-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:44:13-36
-61            android:theme="@style/Theme.GuaguaReader" >
-61-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:45:13-54
-62            <intent-filter>
-62-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:46:13-49:29
-63                <action android:name="android.intent.action.MAIN" />
-63-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:47:17-69
-63-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:47:25-66
-64
-65                <category android:name="android.intent.category.LAUNCHER" />
-65-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:48:17-77
-65-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:48:27-74
-66            </intent-filter>
-67        </activity>
-68
-69        <!-- 语音交互服务 -->
-70        <service
-70-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:53:9-63:19
-71            android:name="com.guagua.reader.service.VoiceInteractionService"
-71-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:54:13-60
-72            android:exported="true"
-72-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:55:13-36
-73            android:permission="android.permission.BIND_VOICE_INTERACTION_SERVICE" >
-73-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:56:13-83
-74            <meta-data
-74-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:57:13-59:69
-75                android:name="android.voice_interaction"
-75-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:58:17-57
-76                android:resource="@xml/voice_interaction_service" />
-76-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:59:17-66
-77
-78            <intent-filter>
-78-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:60:13-62:29
-79                <action android:name="android.service.voice.VoiceInteractionService" />
-79-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:61:17-88
-79-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:61:25-85
-80            </intent-filter>
-81        </service>
-82
-83        <!-- 无障碍服务 -->
-84        <service
-84-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:66:9-76:19
-85            android:name="com.guagua.reader.service.ContentAccessibilityService"
-85-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:67:13-64
-86            android:exported="true"
-86-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:68:13-36
-87            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
-87-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:69:13-79
-88            <intent-filter>
-88-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:70:13-72:29
-89                <action android:name="android.accessibilityservice.AccessibilityService" />
-89-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:71:17-92
-89-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:71:25-89
-90            </intent-filter>
-91
-92            <meta-data
-92-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:73:13-75:72
-93                android:name="android.accessibilityservice"
-93-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:74:17-60
-94                android:resource="@xml/accessibility_service_config" />
-94-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:75:17-69
-95        </service>
-96
-97        <!-- 前台服务 - 朗读服务 -->
-98        <service
-98-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:79:9-82:61
-99            android:name="com.guagua.reader.service.ReaderService"
-99-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:80:13-50
-100            android:exported="false"
-100-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:81:13-37
-101            android:foregroundServiceType="mediaPlayback" />
-101-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:82:13-58
-102
-103        <provider
-103-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
-104            android:name="androidx.startup.InitializationProvider"
-104-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
-105            android:authorities="com.guagua.reader.androidx-startup"
-105-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
-106            android:exported="false" >
-106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
-107            <meta-data
-107-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
-108                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-108-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
-109                android:value="androidx.startup" />
-109-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
-110            <meta-data
-110-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\jason\.gradle\caches\transforms-3\ef673f3be81b63a51df09c1e74d09cf4\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
-111                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-111-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\jason\.gradle\caches\transforms-3\ef673f3be81b63a51df09c1e74d09cf4\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
-112                android:value="androidx.startup" />
-112-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\jason\.gradle\caches\transforms-3\ef673f3be81b63a51df09c1e74d09cf4\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
-113            <meta-data
-113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
-114                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
-115                android:value="androidx.startup" />
-115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
-116        </provider>
-117
-118        <receiver
-118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
-119            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
-120            android:directBootAware="false"
-120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
-121            android:enabled="true"
-121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
-122            android:exported="true"
-122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
-123            android:permission="android.permission.DUMP" >
-123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
-124            <intent-filter>
-124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
-125                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
-125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
-126            </intent-filter>
-127            <intent-filter>
-127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
-128                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
-128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
-129            </intent-filter>
-130            <intent-filter>
-130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
-131                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
-131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
-132            </intent-filter>
-133            <intent-filter>
-133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
-134                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
-134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
-135            </intent-filter>
-136        </receiver>
-137    </application>
-138
-139</manifest>
+55        android:testOnly="true"
+56        android:theme="@style/Theme.GuaguaReader" >
+56-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:39:9-50
+57
+58        <!-- 主 Activity -->
+59        <activity
+59-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:42:9-50:20
+60            android:name="com.guagua.reader.ui.MainActivity"
+60-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:43:13-44
+61            android:exported="true"
+61-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:44:13-36
+62            android:theme="@style/Theme.GuaguaReader" >
+62-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:45:13-54
+63            <intent-filter>
+63-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:46:13-49:29
+64                <action android:name="android.intent.action.MAIN" />
+64-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:47:17-69
+64-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:47:25-66
+65
+66                <category android:name="android.intent.category.LAUNCHER" />
+66-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:48:17-77
+66-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:48:27-74
+67            </intent-filter>
+68        </activity>
+69
+70        <!-- 语音交互服务 -->
+71        <service
+71-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:53:9-63:19
+72            android:name="com.guagua.reader.service.VoiceInteractionService"
+72-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:54:13-60
+73            android:exported="true"
+73-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:55:13-36
+74            android:permission="android.permission.BIND_VOICE_INTERACTION_SERVICE" >
+74-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:56:13-83
+75            <meta-data
+75-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:57:13-59:69
+76                android:name="android.voice_interaction"
+76-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:58:17-57
+77                android:resource="@xml/voice_interaction_service" />
+77-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:59:17-66
+78
+79            <intent-filter>
+79-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:60:13-62:29
+80                <action android:name="android.service.voice.VoiceInteractionService" />
+80-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:61:17-88
+80-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:61:25-85
+81            </intent-filter>
+82        </service>
+83
+84        <!-- 无障碍服务 -->
+85        <service
+85-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:66:9-76:19
+86            android:name="com.guagua.reader.service.ContentAccessibilityService"
+86-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:67:13-64
+87            android:exported="true"
+87-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:68:13-36
+88            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+88-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:69:13-79
+89            <intent-filter>
+89-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:70:13-72:29
+90                <action android:name="android.accessibilityservice.AccessibilityService" />
+90-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:71:17-92
+90-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:71:25-89
+91            </intent-filter>
+92
+93            <meta-data
+93-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:73:13-75:72
+94                android:name="android.accessibilityservice"
+94-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:74:17-60
+95                android:resource="@xml/accessibility_service_config" />
+95-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:75:17-69
+96        </service>
+97
+98        <!-- 前台服务 - 朗读服务 -->
+99        <service
+99-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:79:9-82:61
+100            android:name="com.guagua.reader.service.ReaderService"
+100-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:80:13-50
+101            android:exported="false"
+101-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:81:13-37
+102            android:foregroundServiceType="mediaPlayback" />
+102-->C:\Users\jason\projects\guagua-reader\app\src\main\AndroidManifest.xml:82:13-58
+103
+104        <provider
+104-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+105            android:name="androidx.startup.InitializationProvider"
+105-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+106            android:authorities="com.guagua.reader.androidx-startup"
+106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+107            android:exported="false" >
+107-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+108            <meta-data
+108-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+109                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+109-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+110                android:value="androidx.startup" />
+110-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jason\.gradle\caches\transforms-3\5bd09d469f39497674f99ddfe48d0ff2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+111            <meta-data
+111-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\jason\.gradle\caches\transforms-3\ef673f3be81b63a51df09c1e74d09cf4\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+112                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+112-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\jason\.gradle\caches\transforms-3\ef673f3be81b63a51df09c1e74d09cf4\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+113                android:value="androidx.startup" />
+113-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\jason\.gradle\caches\transforms-3\ef673f3be81b63a51df09c1e74d09cf4\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+114            <meta-data
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+115                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+116                android:value="androidx.startup" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+117        </provider>
+118
+119        <receiver
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+120            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+121            android:directBootAware="false"
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+122            android:enabled="true"
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+123            android:exported="true"
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+124            android:permission="android.permission.DUMP" >
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+126                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+129                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+130            </intent-filter>
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+132                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+133            </intent-filter>
+134            <intent-filter>
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+135                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\jason\.gradle\caches\transforms-3\820e62f0b30c90bc6c88badac0db92dc\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+136            </intent-filter>
+137        </receiver>
+138    </application>
+139
+140</manifest>
