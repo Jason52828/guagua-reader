@@ -30,4 +30,3 @@ string reader_notification_title
 string wake_word
 style Theme.GuaguaReader
 xml accessibility_service_config
-xml voice_interaction_service

@@ -7151,4 +7151,3 @@ int styleable ViewTransition_viewTransitionMode 14
 int[] styleable include { 0x7f030132 }
 int styleable include_constraintSet 0
 int xml accessibility_service_config 0x7f120000
-int xml voice_interaction_service 0x7f120001

@@ -7,7 +7,7 @@
     <string name="reader_notification_content">下拉控制播放</string>
     <string name="reader_notification_title">正在朗读</string>
     <string name="wake_word">呱呱</string>
-    <style name="Theme.GuaguaReader" parent="android:Theme.Material.Light.NoActionBar">
+    <style name="Theme.GuaguaReader" parent="Theme.Material3.Light.NoActionBar">
         <item name="android:statusBarColor">@android:color/transparent</item>
     </style>
 </resources>

@@ -2915,7 +2915,6 @@ com.guagua.reader:animator/mtrl_fab_show_motion_spec = 0x7f02001f
 com.guagua.reader:id/action_mode_bar_stub = 0x7f080041
 com.guagua.reader:color/m3_sys_color_dynamic_light_on_secondary = 0x7f0501a5
 com.guagua.reader:dimen/m3_comp_fab_primary_focus_state_layer_opacity = 0x7f060118
-com.guagua.reader:xml/voice_interaction_service = 0x7f120001
 com.guagua.reader:integer/m3_sys_motion_duration_long1 = 0x7f090013
 com.guagua.reader:color/m3_sys_color_dynamic_light_on_primary_container = 0x7f0501a4
 com.guagua.reader:styleable/OnClick = 0x7f11006d
