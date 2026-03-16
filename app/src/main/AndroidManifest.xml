@@ -11,6 +11,15 @@
     <!-- 通知权限 -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
+    <!-- 麦克风权限 - 语音唤醒 -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- 前台服务权限 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+
+    <!-- 悬浮窗权限 -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
@@ -42,6 +51,30 @@
             android:name=".service.ReaderService"
             android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
+
+        <!-- 无障碍服务 - 静默监听 -->
+        <service
+            android:name=".service.ReaderAccessibilityService"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+
+        <!-- 语音唤醒服务 -->
+        <service
+            android:name=".service.VoiceWakeService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+
+        <!-- 悬浮按钮服务 -->
+        <service
+            android:name=".service.FloatingButtonService"
+            android:exported="false" />
 
     </application>
 </manifest>
